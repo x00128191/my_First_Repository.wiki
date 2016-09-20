@@ -27,3 +27,5 @@ Horizontal rules are created by placing three or more hyphens, asterisks or unde
 
 inline link is square brackets with what you want displayed followed by normal brackets with website in it e.g 
 [google](https://google.ie)
+
+To create a reference link, use two sets of square brackets. [[https://google.ie|google]] will link to the internal reference internal-ref.
