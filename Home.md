@@ -1,7 +1,24 @@
 # Welcome to the my_First_Repository wiki!
 
-## smaller header
+## Welcome to the my_First_Repository wiki!
 
-### even smaller header
+### Welcome to the my_First_Repository wiki!
 
-> this is a blockquote
+>to make a block quote use > at start of line
+
+ordered list coming up
+1 item 1
+2 item 2
+3 item 3
+
+unordered list
+* use * to make one
+* or use +
+* or use -
+
+
+    Markdown wraps code blocks in pre-formatted tags to preserve indentation in your code blocks. To create a code block, indent the entire block by at least 4 spaces or one tab
+
+
+Horizontal rules are created by placing three or more hyphens, asterisks or underscores on a line by themselves. Spaces are allowed between the hyphens, asterisks or underscores. ___
+
