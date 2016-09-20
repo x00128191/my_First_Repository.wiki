@@ -29,3 +29,7 @@ inline link is square brackets with what you want displayed followed by normal b
 [google](https://google.ie)
 
 To create a reference link, use two sets of square brackets. [[https://google.ie|google]] will link to the internal reference internal-ref.
+
+To create inline spans of code, simply wrap the code in backticks (`). Markdown will turn `myFunction` into myFunction.
+
+`myCodeTest`
