@@ -7,9 +7,9 @@
 >to make a block quote use > at start of line
 
 ordered list coming up
-1 item 1
-2 item 2
-3 item 3
+1. item 1
+2. item 2
+3. item 3
 
 unordered list
 * use * to make one
